@@ -6,7 +6,7 @@ import org.springframework.stereotype.Service;
 public class CalculatorService {
 
     public int add(int a, int b) {
-        return a + b;
+        return Math.addExact(a, b);
     }
 
     public int sub(int a, int b) {
