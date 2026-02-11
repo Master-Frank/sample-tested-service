@@ -10,7 +10,7 @@ public class CalculatorService {
     }
 
     public int sub(int a, int b) {
-        return a - b;
+        return Math.subtractExact(a, b);
     }
 
     public int mul(int a, int b) {
