@@ -17,6 +17,7 @@ public class DemoController {
 
     @GetMapping("/demo/ping")
     public ResponseEntity<String> ping() {
+        calculatorService.warmup();
         return ResponseEntity.ok("pong");
     }
 
